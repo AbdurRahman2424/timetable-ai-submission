@@ -1,0 +1,6068 @@
+{
+  "meta": {
+    "name": "Bahria University Lahore - BSCS Timetabling Dataset (real roadmap, full load)",
+    "version": "2.0",
+    "profile": "full",
+    "seed": 42,
+    "generated": "2026-12-08",
+    "sources": [
+      "MoM 45th ACM: Semester-wise Revised Roadmap of BSCS",
+      "Registered Courses, Fall-2024 to Fall-2026 (Bahria University portal)"
+    ],
+    "description": "Real BSCS course codes, titles, credit hours and teacher names from the department. Contains a few deliberately messy entries for validation.",
+    "counts": {
+      "courses_catalog_entries": 129,
+      "courses_unique_codes": 128,
+      "sections": 16,
+      "teachers": 44,
+      "rooms": 19,
+      "labs": 8,
+      "offerings": 144,
+      "elective_groups": 2,
+      "slots": 38
+    },
+    "anonymized_from": "dataset_base.json"
+  },
+  "time": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "lecture_periods": [
+      {
+        "id": "P1",
+        "start": "08:30",
+        "end": "09:50"
+      },
+      {
+        "id": "P2",
+        "start": "09:50",
+        "end": "11:10"
+      },
+      {
+        "id": "P3",
+        "start": "11:10",
+        "end": "12:30"
+      },
+      {
+        "id": "P4",
+        "start": "13:30",
+        "end": "14:50"
+      },
+      {
+        "id": "P5",
+        "start": "14:50",
+        "end": "16:10"
+      },
+      {
+        "id": "P6",
+        "start": "16:10",
+        "end": "17:30"
+      }
+    ],
+    "evening_periods": [
+      {
+        "id": "E1",
+        "start": "17:30",
+        "end": "18:50"
+      },
+      {
+        "id": "E2",
+        "start": "18:50",
+        "end": "20:10"
+      }
+    ],
+    "friday_prayer_window": [
+      "FRI-P4"
+    ],
+    "slots": [
+      {
+        "id": "MON-P1",
+        "day": "Mon",
+        "period": "P1",
+        "start": "08:30",
+        "end": "09:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-P2",
+        "day": "Mon",
+        "period": "P2",
+        "start": "09:50",
+        "end": "11:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-P3",
+        "day": "Mon",
+        "period": "P3",
+        "start": "11:10",
+        "end": "12:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-P4",
+        "day": "Mon",
+        "period": "P4",
+        "start": "13:30",
+        "end": "14:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-P5",
+        "day": "Mon",
+        "period": "P5",
+        "start": "14:50",
+        "end": "16:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-P6",
+        "day": "Mon",
+        "period": "P6",
+        "start": "16:10",
+        "end": "17:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P1",
+        "day": "Tue",
+        "period": "P1",
+        "start": "08:30",
+        "end": "09:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P2",
+        "day": "Tue",
+        "period": "P2",
+        "start": "09:50",
+        "end": "11:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P3",
+        "day": "Tue",
+        "period": "P3",
+        "start": "11:10",
+        "end": "12:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P4",
+        "day": "Tue",
+        "period": "P4",
+        "start": "13:30",
+        "end": "14:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P5",
+        "day": "Tue",
+        "period": "P5",
+        "start": "14:50",
+        "end": "16:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "TUE-P6",
+        "day": "Tue",
+        "period": "P6",
+        "start": "16:10",
+        "end": "17:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P1",
+        "day": "Wed",
+        "period": "P1",
+        "start": "08:30",
+        "end": "09:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P2",
+        "day": "Wed",
+        "period": "P2",
+        "start": "09:50",
+        "end": "11:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P3",
+        "day": "Wed",
+        "period": "P3",
+        "start": "11:10",
+        "end": "12:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P4",
+        "day": "Wed",
+        "period": "P4",
+        "start": "13:30",
+        "end": "14:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P5",
+        "day": "Wed",
+        "period": "P5",
+        "start": "14:50",
+        "end": "16:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "WED-P6",
+        "day": "Wed",
+        "period": "P6",
+        "start": "16:10",
+        "end": "17:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P1",
+        "day": "Thu",
+        "period": "P1",
+        "start": "08:30",
+        "end": "09:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P2",
+        "day": "Thu",
+        "period": "P2",
+        "start": "09:50",
+        "end": "11:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P3",
+        "day": "Thu",
+        "period": "P3",
+        "start": "11:10",
+        "end": "12:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P4",
+        "day": "Thu",
+        "period": "P4",
+        "start": "13:30",
+        "end": "14:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P5",
+        "day": "Thu",
+        "period": "P5",
+        "start": "14:50",
+        "end": "16:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "THU-P6",
+        "day": "Thu",
+        "period": "P6",
+        "start": "16:10",
+        "end": "17:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "FRI-P1",
+        "day": "Fri",
+        "period": "P1",
+        "start": "08:30",
+        "end": "09:50",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "FRI-P2",
+        "day": "Fri",
+        "period": "P2",
+        "start": "09:50",
+        "end": "11:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "FRI-P3",
+        "day": "Fri",
+        "period": "P3",
+        "start": "11:10",
+        "end": "12:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "FRI-P4",
+        "day": "Fri",
+        "period": "P4",
+        "start": "13:30",
+        "end": "14:50",
+        "evening": false,
+        "blocked": true
+      },
+      {
+        "id": "FRI-P5",
+        "day": "Fri",
+        "period": "P5",
+        "start": "14:50",
+        "end": "16:10",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "FRI-P6",
+        "day": "Fri",
+        "period": "P6",
+        "start": "16:10",
+        "end": "17:30",
+        "evening": false,
+        "blocked": false
+      },
+      {
+        "id": "MON-E1",
+        "day": "Mon",
+        "period": "E1",
+        "start": "17:30",
+        "end": "18:50",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "MON-E2",
+        "day": "Mon",
+        "period": "E2",
+        "start": "18:50",
+        "end": "20:10",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "TUE-E1",
+        "day": "Tue",
+        "period": "E1",
+        "start": "17:30",
+        "end": "18:50",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "TUE-E2",
+        "day": "Tue",
+        "period": "E2",
+        "start": "18:50",
+        "end": "20:10",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "WED-E1",
+        "day": "Wed",
+        "period": "E1",
+        "start": "17:30",
+        "end": "18:50",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "WED-E2",
+        "day": "Wed",
+        "period": "E2",
+        "start": "18:50",
+        "end": "20:10",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "THU-E1",
+        "day": "Thu",
+        "period": "E1",
+        "start": "17:30",
+        "end": "18:50",
+        "evening": true,
+        "blocked": false
+      },
+      {
+        "id": "THU-E2",
+        "day": "Thu",
+        "period": "E2",
+        "start": "18:50",
+        "end": "20:10",
+        "evening": true,
+        "blocked": false
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "B1",
+      "name": "B1",
+      "floor": "Basement",
+      "type": "classroom",
+      "capacity": 30,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "B2",
+      "name": "B2",
+      "floor": "Basement",
+      "type": "classroom",
+      "capacity": 40,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "F2",
+      "name": "F2",
+      "floor": "First Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "F3",
+      "name": "F3",
+      "floor": "First Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "F4",
+      "name": "F4",
+      "floor": "First Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "F5",
+      "name": "F5",
+      "floor": "First Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "SL1",
+      "name": "Software Lab 1",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "gpu"
+      ],
+      "equipment": [
+        "Workstations",
+        "Software environment"
+      ]
+    },
+    {
+      "id": "SL2",
+      "name": "Software Lab 2",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "linux"
+      ],
+      "equipment": [
+        "Linux workstations",
+        "OS practical environment"
+      ]
+    },
+    {
+      "id": "PL1",
+      "name": "Programming Lab 1",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "gpu"
+      ],
+      "equipment": [
+        "GPU workstations",
+        "Programming environment"
+      ]
+    },
+    {
+      "id": "PL2",
+      "name": "Programming Lab 2",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "gpu"
+      ],
+      "equipment": [
+        "GPU workstations",
+        "Programming environment"
+      ]
+    },
+    {
+      "id": "NW-L",
+      "name": "Networks Lab",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "network"
+      ],
+      "equipment": [
+        "Routers",
+        "Switches",
+        "Network simulators"
+      ]
+    },
+    {
+      "id": "E-L",
+      "name": "Electronics Lab",
+      "floor": "Second Floor",
+      "type": "physics_lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [
+        "physics"
+      ],
+      "equipment": [
+        "Electronics apparatus",
+        "Physics workbenches"
+      ]
+    },
+    {
+      "id": "LAB-5",
+      "name": "Computer Lab 5",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Workstations"
+      ]
+    },
+    {
+      "id": "LAB-6",
+      "name": "Computer Lab 6",
+      "floor": "Second Floor",
+      "type": "lab",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Workstations"
+      ]
+    },
+    {
+      "id": "T4",
+      "name": "T4",
+      "floor": "Third Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "T6",
+      "name": "T6",
+      "floor": "Third Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "FT4",
+      "name": "FT4",
+      "floor": "Fourth Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "FT5",
+      "name": "FT5",
+      "floor": "Fourth Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    },
+    {
+      "id": "FT7",
+      "name": "FT7",
+      "floor": "Fourth Floor",
+      "type": "classroom",
+      "capacity": 50,
+      "building": "Main",
+      "capabilities": [],
+      "equipment": [
+        "Projector"
+      ]
+    }
+  ],
+  "teachers": [
+    {
+      "id": "T01",
+      "name": "DR. TEACHER T01",
+      "email": "",
+      "rank": "Associate Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "ARCH"
+      ],
+      "taught_codes": [
+        "CSC 327"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "FRI-P3",
+        "FRI-P5",
+        "MON-E1",
+        "MON-P2",
+        "THU-E1",
+        "THU-P2",
+        "THU-P6",
+        "TUE-E2",
+        "TUE-P2",
+        "TUE-P4",
+        "WED-E1",
+        "WED-P1"
+      ],
+      "preferences": {
+        "MON-P1": 0,
+        "MON-P3": 1,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -1,
+        "TUE-P1": -1,
+        "TUE-P3": 3,
+        "TUE-P5": -1,
+        "TUE-P6": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "WED-P4": -1,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -2,
+        "THU-P3": 2,
+        "THU-P4": -1,
+        "THU-P5": -1,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T02",
+      "name": "DR. TEACHER T02",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "MATH"
+      ],
+      "taught_codes": [
+        "GSC 114",
+        "GSL 113"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "THU-E1",
+        "TUE-E2",
+        "TUE-P1",
+        "TUE-P3",
+        "WED-E1",
+        "WED-E2",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P3": 2,
+        "MON-P4": 1,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P2": 1,
+        "TUE-P4": 0,
+        "TUE-P5": 0,
+        "TUE-P6": -2,
+        "WED-P1": -2,
+        "WED-P2": 0,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": -1,
+        "THU-P2": 2,
+        "THU-P3": 1,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -1,
+        "FRI-P1": -2,
+        "FRI-P2": 1,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T03",
+      "name": "DR. TEACHER T03",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "MATH"
+      ],
+      "taught_codes": [
+        "GSC 110",
+        "GSC 121"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "MON-E1",
+        "MON-E2",
+        "MON-P5",
+        "THU-E2",
+        "THU-P5",
+        "TUE-P6",
+        "WED-E1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P2": 1,
+        "MON-P3": 1,
+        "MON-P4": 1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 3,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "WED-P1": 0,
+        "WED-P2": 2,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": 0,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P6": -2,
+        "FRI-P2": 1,
+        "FRI-P3": 1,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T04",
+      "name": "DR. TEACHER T04",
+      "email": "",
+      "rank": "Associate Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI"
+      ],
+      "taught_codes": [
+        "CSC 412"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P2",
+        "FRI-P6",
+        "MON-E1",
+        "MON-E2",
+        "MON-P1",
+        "MON-P2",
+        "MON-P5",
+        "THU-E1",
+        "THU-P3",
+        "TUE-P1",
+        "TUE-P2",
+        "TUE-P3",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P6": -1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -2,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P2": 0,
+        "THU-P4": -1,
+        "THU-P5": 0,
+        "THU-P6": -3,
+        "FRI-P1": -3,
+        "FRI-P3": 1,
+        "FRI-P5": -2
+      }
+    },
+    {
+      "id": "T05",
+      "name": "DR. TEACHER T05",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "CS"
+      ],
+      "taught_codes": [
+        "FYP 400"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P3",
+        "MON-E1",
+        "MON-P4",
+        "THU-E2",
+        "THU-P3",
+        "TUE-E2",
+        "WED-E1",
+        "WED-P3"
+      ],
+      "preferences": {}
+    },
+    {
+      "id": "T06",
+      "name": "DR. TEACHER T06",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "DS"
+      ],
+      "taught_codes": [
+        "CSC 487",
+        "AIC 301"
+      ],
+      "max_weekly_hours": 10,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-P2",
+        "MON-P3",
+        "THU-P1",
+        "THU-P4",
+        "THU-P6",
+        "TUE-E1",
+        "TUE-P5",
+        "WED-E1",
+        "WED-E2",
+        "WED-P4"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": -2,
+        "TUE-P2": 2,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P6": -2,
+        "WED-P1": 0,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P2": 2,
+        "THU-P3": 2,
+        "THU-P5": -1,
+        "FRI-P1": -3,
+        "FRI-P2": -1,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T07",
+      "name": "DR. TEACHER T07",
+      "email": "",
+      "rank": "Associate Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "HSS 423"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-E2",
+        "MON-P2",
+        "MON-P4",
+        "THU-E1",
+        "THU-P2",
+        "TUE-E2",
+        "TUE-P2",
+        "TUE-P5",
+        "TUE-P6",
+        "WED-E2",
+        "WED-P4"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P3": 1,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P3": 2,
+        "WED-P5": -2,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 0,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T08",
+      "name": "DR. TEACHER T08",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI"
+      ],
+      "taught_codes": [
+        "AIC 401"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-P2",
+        "THU-E2",
+        "THU-P2",
+        "THU-P5",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P3",
+        "WED-P2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P3": 3,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -2,
+        "TUE-P1": 0,
+        "TUE-P2": 1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P3": 2,
+        "THU-P4": 1,
+        "THU-P6": -1,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 2,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T09",
+      "name": "DR. TEACHER T09",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "SE",
+        "SEC"
+      ],
+      "taught_codes": [
+        "CSC 490",
+        "CSC 407"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "THU-E1",
+        "THU-E2",
+        "THU-P2",
+        "THU-P3",
+        "WED-P3"
+      ],
+      "preferences": {}
+    },
+    {
+      "id": "T10",
+      "name": "DR. TEACHER T10",
+      "email": "",
+      "rank": "Associate Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "MGT 242"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-E1",
+        "THU-E2",
+        "THU-P3",
+        "TUE-E1",
+        "TUE-P2",
+        "TUE-P3",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": 0,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P4": 0,
+        "THU-P5": -2,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 2,
+        "FRI-P5": -3,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T11",
+      "name": "DR. TEACHER T11",
+      "email": "",
+      "rank": "Assistant Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "MATH"
+      ],
+      "taught_codes": [
+        "GSC 221",
+        "GSC 122"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P1",
+        "MON-E2",
+        "TUE-E1",
+        "TUE-E2",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P2": 0,
+        "TUE-P3": 3,
+        "TUE-P4": -1,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -2,
+        "WED-P2": 0,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -3,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -3,
+        "FRI-P2": 1,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T12",
+      "name": "MR. TEACHER T12",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "BES 103"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-P1",
+        "MON-P4",
+        "THU-E2",
+        "THU-P3",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P1",
+        "TUE-P2",
+        "WED-P2",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P3": 3,
+        "TUE-P4": 0,
+        "TUE-P5": 0,
+        "TUE-P6": -1,
+        "WED-P1": -1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P6": -1,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P4": 0,
+        "THU-P5": -2,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T13",
+      "name": "MR. TEACHER T13",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "NET"
+      ],
+      "taught_codes": [
+        "CEN 223"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "THU-E1",
+        "THU-E2",
+        "THU-P2",
+        "WED-E1",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 1,
+        "TUE-P4": 1,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": 1,
+        "WED-P5": 0,
+        "WED-P6": -1,
+        "THU-P1": -1,
+        "THU-P3": 1,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -3,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T14",
+      "name": "MR. TEACHER T14",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "ISL 101"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "MON-P5",
+        "THU-E1",
+        "THU-E2",
+        "THU-P2",
+        "THU-P3",
+        "TUE-E1",
+        "TUE-E2",
+        "WED-P1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": 0,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 1,
+        "MON-P6": -1,
+        "TUE-P1": -2,
+        "TUE-P2": 2,
+        "TUE-P3": 1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P2": 0,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": 0,
+        "THU-P4": -1,
+        "THU-P5": -1,
+        "THU-P6": -3,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T15",
+      "name": "MR. TEACHER T15",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "GEN",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 114",
+        "CSL 114",
+        "CSC 113",
+        "AIL 301"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-P1",
+        "MON-P5",
+        "THU-E1",
+        "TUE-E1",
+        "TUE-P6",
+        "WED-E1",
+        "WED-E2",
+        "WED-P2",
+        "WED-P4",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 1,
+        "MON-P4": -1,
+        "MON-P6": -2,
+        "TUE-P1": 0,
+        "TUE-P2": 2,
+        "TUE-P3": 1,
+        "TUE-P4": 0,
+        "TUE-P5": 0,
+        "WED-P1": -2,
+        "WED-P3": 2,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": -1,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T16",
+      "name": "MR. TEACHER T16",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "CS",
+        "DS"
+      ],
+      "taught_codes": [
+        "CSC 220",
+        "CSL 220",
+        "CSC 315"
+      ],
+      "max_weekly_hours": 18,
+      "unavailable_slots": [
+        "FRI-P2",
+        "MON-E1",
+        "MON-E2",
+        "MON-P2",
+        "MON-P3",
+        "THU-P1",
+        "THU-P6",
+        "TUE-P3",
+        "TUE-P4",
+        "TUE-P6",
+        "WED-E1",
+        "WED-E2",
+        "WED-P4"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P4": 0,
+        "MON-P5": 0,
+        "MON-P6": -3,
+        "TUE-P1": 0,
+        "TUE-P2": 1,
+        "TUE-P5": -2,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P3": 2,
+        "WED-P5": -2,
+        "WED-P6": -2,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 1,
+        "THU-P5": -1,
+        "FRI-P1": -2,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T17",
+      "name": "MR. TEACHER T17",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "DS",
+        "OS",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 320",
+        "CSL 320",
+        "SEN 320",
+        "CSC 452"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "TUE-E1",
+        "TUE-E2",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P2": 2,
+        "TUE-P3": 3,
+        "TUE-P4": 0,
+        "TUE-P5": -2,
+        "TUE-P6": -2,
+        "WED-P1": -2,
+        "WED-P2": 2,
+        "WED-P3": 2,
+        "WED-P4": -1,
+        "WED-P5": -1,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 1,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -1,
+        "FRI-P2": 0,
+        "FRI-P3": 0,
+        "FRI-P5": -2,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T18",
+      "name": "MR. TEACHER T18",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "part-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "GEN",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 114",
+        "CSL 114",
+        "CSC 210",
+        "CSL 210"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P3",
+        "FRI-P5",
+        "FRI-P6",
+        "MON-E2",
+        "MON-P4",
+        "MON-P5",
+        "MON-P6",
+        "THU-E2",
+        "THU-P2",
+        "THU-P4",
+        "THU-P5",
+        "THU-P6",
+        "TUE-E2",
+        "TUE-P4",
+        "TUE-P5",
+        "TUE-P6",
+        "WED-E1",
+        "WED-P3",
+        "WED-P4",
+        "WED-P5",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "THU-P1": 0,
+        "THU-P3": 2,
+        "FRI-P1": -3,
+        "FRI-P2": 0
+      }
+    },
+    {
+      "id": "T19",
+      "name": "MR. TEACHER T19",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "CS"
+      ],
+      "taught_codes": [
+        "CSC 315"
+      ],
+      "max_weekly_hours": 18,
+      "unavailable_slots": [
+        "MON-E2",
+        "THU-E1",
+        "TUE-P3",
+        "WED-E1",
+        "WED-E2",
+        "WED-P2",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P2": 0,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -1,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P4": -1,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P4": 1,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T20",
+      "name": "MR. TEACHER T20",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "DS"
+      ],
+      "taught_codes": [
+        "CSC 488",
+        "CSC 464"
+      ],
+      "max_weekly_hours": 18,
+      "unavailable_slots": [
+        "FRI-P2",
+        "MON-E1",
+        "MON-E2",
+        "MON-P2",
+        "THU-E1",
+        "THU-E2",
+        "THU-P1",
+        "THU-P3",
+        "TUE-P5"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P2": 2,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 2,
+        "WED-P3": 2,
+        "WED-P4": 1,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P2": 0,
+        "THU-P4": 0,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P3": 0,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T21",
+      "name": "MR. TEACHER T21",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "MATH"
+      ],
+      "taught_codes": [
+        "GSC 114"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "TUE-P2",
+        "WED-E1",
+        "WED-E2",
+        "WED-P1",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P3": 1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P6": -2,
+        "THU-P1": -2,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 1,
+        "THU-P5": -2,
+        "THU-P6": -3,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T22",
+      "name": "MR. TEACHER T22",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI"
+      ],
+      "taught_codes": [
+        "AIC 301"
+      ],
+      "max_weekly_hours": 20,
+      "unavailable_slots": [
+        "FRI-P6",
+        "MON-E2",
+        "THU-E1",
+        "THU-E2",
+        "THU-P1",
+        "TUE-E2",
+        "TUE-P3",
+        "WED-P1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": -1,
+        "WED-P5": -2,
+        "THU-P2": 0,
+        "THU-P3": 1,
+        "THU-P4": 0,
+        "THU-P5": -2,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 1,
+        "FRI-P3": 0,
+        "FRI-P5": -1
+      }
+    },
+    {
+      "id": "T23",
+      "name": "MR. TEACHER T23",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "PAK 103"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "TUE-E1",
+        "TUE-P2",
+        "TUE-P5",
+        "WED-E2",
+        "WED-P1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 1,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -1,
+        "TUE-P1": -1,
+        "TUE-P3": 1,
+        "TUE-P4": 0,
+        "TUE-P6": -3,
+        "WED-P2": 0,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 1,
+        "FRI-P3": 2,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T24",
+      "name": "MR. TEACHER T24",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "ARCH",
+        "NET"
+      ],
+      "taught_codes": [
+        "CEL 223",
+        "CEN 323",
+        "CEL 323"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P3",
+        "MON-E1",
+        "MON-P1",
+        "THU-E1",
+        "THU-P1",
+        "THU-P4",
+        "TUE-E2",
+        "TUE-P4",
+        "WED-E2",
+        "WED-P4"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 1,
+        "MON-P4": 0,
+        "MON-P5": -2,
+        "MON-P6": -2,
+        "TUE-P1": 0,
+        "TUE-P2": 1,
+        "TUE-P3": 3,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P3": 2,
+        "WED-P5": -2,
+        "WED-P6": -2,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P2": -1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T25",
+      "name": "MS. TEACHER T25",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "ENG 134",
+        "ENG 123"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "MON-P3",
+        "THU-E1",
+        "THU-E2",
+        "THU-P1",
+        "THU-P2",
+        "THU-P4",
+        "TUE-P2",
+        "WED-E1",
+        "WED-E2",
+        "WED-P4",
+        "WED-P5"
+      ],
+      "preferences": {}
+    },
+    {
+      "id": "T26",
+      "name": "MS. TEACHER T26",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "DS",
+        "SE"
+      ],
+      "taught_codes": [
+        "SEN 220",
+        "CSL 488"
+      ],
+      "max_weekly_hours": 20,
+      "unavailable_slots": [
+        "FRI-P2",
+        "FRI-P3",
+        "FRI-P5",
+        "MON-E1",
+        "MON-P1",
+        "MON-P2",
+        "MON-P6",
+        "THU-E2",
+        "TUE-P4",
+        "TUE-P6",
+        "WED-E1",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P5": -1,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 3,
+        "TUE-P5": 0,
+        "WED-P1": 0,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P4": -1,
+        "THU-P5": -1,
+        "THU-P6": -3,
+        "FRI-P1": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T27",
+      "name": "MS. TEACHER T27",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "HSS 219"
+      ],
+      "max_weekly_hours": 18,
+      "unavailable_slots": [
+        "MON-E2",
+        "THU-E2",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P3"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P5": -1,
+        "MON-P6": -3,
+        "TUE-P1": 0,
+        "TUE-P2": 2,
+        "TUE-P4": 1,
+        "TUE-P5": -2,
+        "TUE-P6": -2,
+        "WED-P1": 0,
+        "WED-P2": 1,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 2,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -2,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T28",
+      "name": "MS. TEACHER T28",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 113",
+        "CSL 113",
+        "AIL 401"
+      ],
+      "max_weekly_hours": 10,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P2",
+        "MON-E2",
+        "THU-E2",
+        "THU-P6",
+        "TUE-E1",
+        "TUE-E2",
+        "WED-P2",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P2": 1,
+        "MON-P3": 1,
+        "MON-P4": 0,
+        "MON-P5": 0,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 1,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -3,
+        "WED-P1": -1,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": -1,
+        "THU-P2": 0,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T29",
+      "name": "MS. TEACHER T29",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "ARCH"
+      ],
+      "taught_codes": [
+        "CEN 122",
+        "CEL 122",
+        "CSL 327"
+      ],
+      "max_weekly_hours": 18,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "MON-P2",
+        "MON-P4",
+        "THU-P4",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P4",
+        "WED-P2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P3": 1,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 0,
+        "TUE-P3": 2,
+        "TUE-P5": -2,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P3": 1,
+        "WED-P4": 1,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -2,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P5": -1,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T30",
+      "name": "MS. TEACHER T30",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "DS"
+      ],
+      "taught_codes": [
+        "CSC 470",
+        "CSL 470"
+      ],
+      "max_weekly_hours": 10,
+      "unavailable_slots": [
+        "FRI-P5",
+        "MON-E2",
+        "MON-P1",
+        "THU-E1",
+        "THU-E2",
+        "TUE-P4",
+        "WED-E1",
+        "WED-P2"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P5": -2,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 2,
+        "TUE-P5": 0,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -3,
+        "THU-P1": -1,
+        "THU-P2": 2,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -2,
+        "THU-P6": -3,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T31",
+      "name": "MS. TEACHER T31",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "part-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "CS"
+      ],
+      "taught_codes": [
+        "CSL 411",
+        "CSC 323",
+        "CSL 323"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "FRI-P5",
+        "FRI-P6",
+        "MON-E1",
+        "MON-E2",
+        "MON-P1",
+        "MON-P4",
+        "MON-P5",
+        "MON-P6",
+        "THU-E1",
+        "THU-E2",
+        "THU-P2",
+        "THU-P4",
+        "THU-P5",
+        "THU-P6",
+        "TUE-P4",
+        "TUE-P5",
+        "TUE-P6",
+        "WED-P4",
+        "WED-P5",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P2": 0,
+        "MON-P3": 2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "THU-P1": 0,
+        "THU-P3": 3,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1
+      }
+    },
+    {
+      "id": "T32",
+      "name": "MS. TEACHER T32",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "ENG 101"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-P3",
+        "MON-P5",
+        "THU-P2",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P1",
+        "WED-E1",
+        "WED-P1"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P2": 2,
+        "MON-P4": 0,
+        "MON-P6": -2,
+        "TUE-P2": 1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P2": 2,
+        "WED-P3": 2,
+        "WED-P4": -1,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P3": 2,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -1,
+        "FRI-P1": -1,
+        "FRI-P2": -1,
+        "FRI-P3": 2,
+        "FRI-P5": -2,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T33",
+      "name": "MS. TEACHER T33",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "OS",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 320",
+        "CSL 320",
+        "CSC 341",
+        "CSL 341"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P6",
+        "MON-P1",
+        "MON-P6",
+        "THU-E1",
+        "THU-E2",
+        "TUE-P2",
+        "WED-E1",
+        "WED-E2",
+        "WED-P3"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "TUE-P1": 0,
+        "TUE-P3": 3,
+        "TUE-P4": -1,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 0,
+        "THU-P3": 1,
+        "THU-P4": 0,
+        "THU-P5": -1,
+        "THU-P6": -1,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -2
+      }
+    },
+    {
+      "id": "T34",
+      "name": "MS. TEACHER T34",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "MKT 110"
+      ],
+      "max_weekly_hours": 10,
+      "unavailable_slots": [
+        "FRI-P2",
+        "FRI-P3",
+        "MON-E1",
+        "MON-P4",
+        "THU-E2",
+        "THU-P2",
+        "THU-P3",
+        "THU-P4",
+        "TUE-E2",
+        "TUE-P3",
+        "WED-E1",
+        "WED-P2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P3": 2,
+        "MON-P5": 0,
+        "MON-P6": -1,
+        "TUE-P1": -2,
+        "TUE-P2": 1,
+        "TUE-P4": -1,
+        "TUE-P5": -1,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P1": -1,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T35",
+      "name": "MS. TEACHER T35",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "HUM"
+      ],
+      "taught_codes": [
+        "ENG 101",
+        "ENG 134"
+      ],
+      "max_weekly_hours": 20,
+      "unavailable_slots": [
+        "FRI-P2",
+        "MON-E1",
+        "MON-P1",
+        "TUE-E2",
+        "TUE-P3",
+        "WED-E1",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 1,
+        "MON-P5": 0,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P4": -1,
+        "TUE-P5": 0,
+        "TUE-P6": -3,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": 1,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P1": -3,
+        "FRI-P3": 1,
+        "FRI-P5": -1,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T36",
+      "name": "MS. TEACHER T36",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "DS",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSC 321",
+        "SEN 321"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P5",
+        "MON-E2",
+        "MON-P5",
+        "THU-E1",
+        "TUE-E1",
+        "TUE-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 0,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P5": -1,
+        "TUE-P6": -1,
+        "WED-P1": -1,
+        "WED-P2": 2,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -2,
+        "WED-P6": -1,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": -1,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P2": -1,
+        "FRI-P3": 0,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T37",
+      "name": "MS. TEACHER T37",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "DS",
+        "SE"
+      ],
+      "taught_codes": [
+        "CSL 487",
+        "AIL 301",
+        "SEN 320",
+        "SEL 320"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-E2",
+        "MON-P2",
+        "MON-P4",
+        "THU-P4",
+        "THU-P6",
+        "WED-E1",
+        "WED-E2",
+        "WED-P4"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P3": 2,
+        "MON-P5": 0,
+        "MON-P6": -1,
+        "TUE-P1": -2,
+        "TUE-P2": 1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P5": 0,
+        "TUE-P6": -1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 3,
+        "WED-P5": -1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 0,
+        "THU-P3": 2,
+        "THU-P5": -1,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T38",
+      "name": "MS. TEACHER T38",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "DS"
+      ],
+      "taught_codes": [
+        "CSC 221",
+        "CSL 221"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "MON-E1",
+        "MON-P3",
+        "THU-P2",
+        "THU-P5",
+        "THU-P6",
+        "TUE-E1",
+        "TUE-P2",
+        "TUE-P5",
+        "WED-E1",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P6": -1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": 0,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P3": 3,
+        "THU-P4": -1,
+        "FRI-P1": -1,
+        "FRI-P2": 0,
+        "FRI-P3": 2,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T39",
+      "name": "MS. TEACHER T39",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "ARCH"
+      ],
+      "taught_codes": [
+        "CEN 323",
+        "CEL 323"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P3",
+        "MON-E1",
+        "MON-E2",
+        "MON-P1",
+        "MON-P5",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P2",
+        "TUE-P5",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": 0,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P3": 2,
+        "TUE-P4": 0,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 0,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P6": -2,
+        "THU-P1": -2,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P4": 0,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P2": 0,
+        "FRI-P5": -3,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T40",
+      "name": "DR. TEACHER T40",
+      "email": "",
+      "rank": "Associate Professor",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "ARCH"
+      ],
+      "taught_codes": [
+        "CEN 122",
+        "CEL 122"
+      ],
+      "max_weekly_hours": 16,
+      "unavailable_slots": [
+        "FRI-P5",
+        "THU-E1",
+        "THU-P5",
+        "TUE-E2",
+        "TUE-P1",
+        "TUE-P5",
+        "WED-E1",
+        "WED-E2",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P3": 3,
+        "MON-P4": 0,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P2": 1,
+        "TUE-P3": 3,
+        "TUE-P4": 0,
+        "TUE-P6": -2,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "WED-P4": 1,
+        "WED-P6": -1,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 3,
+        "THU-P4": 0,
+        "THU-P6": -3,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T41",
+      "name": "MR. TEACHER T41",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "pursuing-MS",
+      "admin_role": null,
+      "areas": [
+        "AI",
+        "DS"
+      ],
+      "taught_codes": [
+        "CSL 487",
+        "AIL 301"
+      ],
+      "max_weekly_hours": 20,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P2",
+        "THU-E1",
+        "THU-E2",
+        "THU-P4",
+        "TUE-E1",
+        "TUE-E2",
+        "TUE-P2",
+        "TUE-P4",
+        "WED-P5"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P1": -2,
+        "TUE-P3": 2,
+        "TUE-P5": -1,
+        "TUE-P6": -1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": 1,
+        "WED-P6": -2,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P5": 0,
+        "THU-P6": -2,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T42",
+      "name": "MS. TEACHER T42",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "DS"
+      ],
+      "taught_codes": [
+        "CSL 488"
+      ],
+      "max_weekly_hours": 20,
+      "unavailable_slots": [
+        "MON-E2",
+        "THU-E1",
+        "TUE-P3",
+        "TUE-P6",
+        "WED-E1",
+        "WED-E2"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 1,
+        "MON-P3": 3,
+        "MON-P4": -1,
+        "MON-P5": 0,
+        "MON-P6": -3,
+        "TUE-P1": -2,
+        "TUE-P2": 0,
+        "TUE-P4": -1,
+        "TUE-P5": -1,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 1,
+        "WED-P4": 0,
+        "WED-P5": -2,
+        "WED-P6": -2,
+        "THU-P1": 0,
+        "THU-P2": 1,
+        "THU-P3": 2,
+        "THU-P4": -1,
+        "THU-P5": 0,
+        "THU-P6": -1,
+        "FRI-P1": -2,
+        "FRI-P2": 0,
+        "FRI-P3": 0,
+        "FRI-P5": -3,
+        "FRI-P6": -2
+      }
+    },
+    {
+      "id": "T43",
+      "name": "MR. TEACHER T43",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "SE"
+      ],
+      "taught_codes": [
+        "SEN 320"
+      ],
+      "max_weekly_hours": 14,
+      "unavailable_slots": [
+        "FRI-P1",
+        "FRI-P5",
+        "MON-E1",
+        "MON-P2",
+        "THU-E1",
+        "TUE-E2",
+        "TUE-P4",
+        "WED-E1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -2,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "MON-P5": -1,
+        "MON-P6": -2,
+        "TUE-P1": -1,
+        "TUE-P2": 2,
+        "TUE-P3": 1,
+        "TUE-P5": 0,
+        "TUE-P6": -3,
+        "WED-P1": -1,
+        "WED-P2": 1,
+        "WED-P3": 3,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": -2,
+        "THU-P2": 0,
+        "THU-P3": 2,
+        "THU-P4": 1,
+        "THU-P5": 0,
+        "THU-P6": -3,
+        "FRI-P2": 0,
+        "FRI-P3": 1,
+        "FRI-P6": -3
+      }
+    },
+    {
+      "id": "T44",
+      "name": "MS. TEACHER T44",
+      "email": "",
+      "rank": "Lecturer",
+      "employment": "full-time",
+      "status": "none",
+      "admin_role": null,
+      "areas": [
+        "CS"
+      ],
+      "taught_codes": [
+        "CSC 323",
+        "CSL 323"
+      ],
+      "max_weekly_hours": 12,
+      "unavailable_slots": [
+        "FRI-P2",
+        "MON-P5",
+        "MON-P6",
+        "THU-E2",
+        "TUE-E2",
+        "WED-E1",
+        "WED-E2",
+        "WED-P1",
+        "WED-P6"
+      ],
+      "preferences": {
+        "MON-P1": -1,
+        "MON-P2": 2,
+        "MON-P3": 2,
+        "MON-P4": -1,
+        "TUE-P1": 0,
+        "TUE-P2": 1,
+        "TUE-P3": 2,
+        "TUE-P4": -1,
+        "TUE-P5": -2,
+        "TUE-P6": -2,
+        "WED-P2": 1,
+        "WED-P3": 2,
+        "WED-P4": 0,
+        "WED-P5": -1,
+        "THU-P1": -1,
+        "THU-P2": 1,
+        "THU-P3": 1,
+        "THU-P4": -1,
+        "THU-P5": -2,
+        "THU-P6": -2,
+        "FRI-P1": -2,
+        "FRI-P3": 1,
+        "FRI-P5": -2,
+        "FRI-P6": -3
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": "SEC-1A",
+      "name": "BS (CS)-1 (A) Morning",
+      "semester": 1,
+      "size": 50
+    },
+    {
+      "id": "SEC-1B",
+      "name": "BS (CS)-1 (B) Morning",
+      "semester": 1,
+      "size": 25
+    },
+    {
+      "id": "SEC-2A",
+      "name": "BS (CS)-2 (A) Morning",
+      "semester": 2,
+      "size": 50
+    },
+    {
+      "id": "SEC-2B",
+      "name": "BS (CS)-2 (B) Morning",
+      "semester": 2,
+      "size": 25
+    },
+    {
+      "id": "SEC-3A",
+      "name": "BS (CS)-3 (A) Morning",
+      "semester": 3,
+      "size": 50
+    },
+    {
+      "id": "SEC-3B",
+      "name": "BS (CS)-3 (B) Morning",
+      "semester": 3,
+      "size": 25
+    },
+    {
+      "id": "SEC-4A",
+      "name": "BS (CS)-4 (A) Morning",
+      "semester": 4,
+      "size": 50
+    },
+    {
+      "id": "SEC-4B",
+      "name": "BS (CS)-4 (B) Morning",
+      "semester": 4,
+      "size": 25
+    },
+    {
+      "id": "SEC-5A",
+      "name": "BS (CS)-5 (A) Morning",
+      "semester": 5,
+      "size": 50
+    },
+    {
+      "id": "SEC-5B",
+      "name": "BS (CS)-5 (B) Morning",
+      "semester": 5,
+      "size": 25
+    },
+    {
+      "id": "SEC-6A",
+      "name": "BS (CS)-6 (A) Morning",
+      "semester": 6,
+      "size": 50
+    },
+    {
+      "id": "SEC-6B",
+      "name": "BS (CS)-6 (B) Morning",
+      "semester": 6,
+      "size": 25
+    },
+    {
+      "id": "SEC-7A",
+      "name": "BS (CS)-7 (A) Morning",
+      "semester": 7,
+      "size": 50
+    },
+    {
+      "id": "SEC-7B",
+      "name": "BS (CS)-7 (B) Morning",
+      "semester": 7,
+      "size": 25
+    },
+    {
+      "id": "SEC-8A",
+      "name": "BS (CS)-8 (A) Morning",
+      "semester": 8,
+      "size": 50
+    },
+    {
+      "id": "SEC-8B",
+      "name": "BS (CS)-8 (B) Morning",
+      "semester": 8,
+      "size": 25
+    }
+  ],
+  "courses": [
+    {
+      "id": "C001",
+      "code": "GSC 114",
+      "name": "Applied Physics",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C002",
+      "code": "GSL 113",
+      "name": "Applied Physics Lab",
+      "semester": 1,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "MATH",
+      "elective": false,
+      "paired_theory_id": "C001"
+    },
+    {
+      "id": "C003",
+      "code": "CSC 114",
+      "name": "Introduction to Information & Communication Technology",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "GEN",
+      "elective": false
+    },
+    {
+      "id": "C004",
+      "code": "CSL 114",
+      "name": "Introduction to ICT Lab",
+      "semester": 1,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "GEN",
+      "elective": false,
+      "paired_theory_id": "C003"
+    },
+    {
+      "id": "C005",
+      "code": "CSC 113",
+      "name": "Computer Programming",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": false
+    },
+    {
+      "id": "C006",
+      "code": "CSL 113",
+      "name": "Computer Programming Lab",
+      "semester": 1,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": false,
+      "paired_theory_id": "C005"
+    },
+    {
+      "id": "C007",
+      "code": "GSC 221",
+      "name": "Discrete Mathematics",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C008",
+      "code": "ISL 101",
+      "name": "Islamic Studies/Ethics",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C009",
+      "code": "CSC 308",
+      "name": "Professional Practices & Ethics",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C010",
+      "code": "ISL 107",
+      "name": "Tajweed",
+      "semester": 1,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C011",
+      "code": "GSC 122",
+      "name": "Probability and Statistics",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C012",
+      "code": "CSC 210",
+      "name": "Object Oriented Programming",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": false
+    },
+    {
+      "id": "C013",
+      "code": "CSL 210",
+      "name": "Object Oriented Programming Lab",
+      "semester": 2,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": false,
+      "paired_theory_id": "C012"
+    },
+    {
+      "id": "C014",
+      "code": "CEN 122",
+      "name": "Digital Design",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "ARCH",
+      "elective": false
+    },
+    {
+      "id": "C015",
+      "code": "CEL 122",
+      "name": "Digital Design Lab",
+      "semester": 2,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "ARCH",
+      "elective": false,
+      "paired_theory_id": "C014"
+    },
+    {
+      "id": "C016",
+      "code": "GSC 110",
+      "name": "Applied Calculus and Analytical Geometry",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C017",
+      "code": "ENG 101",
+      "name": "Functional English",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C018",
+      "code": "PAK 103",
+      "name": "Pakistan Studies & Global Perspective",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C019",
+      "code": "ISL 108",
+      "name": "Understanding Quran-I",
+      "semester": 2,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C020",
+      "code": "HSS 219",
+      "name": "Civic and Community Engagement",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C021",
+      "code": "GSC 121",
+      "name": "Linear Algebra",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C022",
+      "code": "GSC 211",
+      "name": "Multivariable Calculus",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "MATH",
+      "elective": false
+    },
+    {
+      "id": "C023",
+      "code": "CEN 223",
+      "name": "Computer Communication & Networks",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "NET",
+      "elective": false
+    },
+    {
+      "id": "C024",
+      "code": "CEL 223",
+      "name": "Computer Communication & Networks Lab",
+      "semester": 3,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "NET",
+      "elective": false,
+      "paired_theory_id": "C023"
+    },
+    {
+      "id": "C025",
+      "code": "CSC 221",
+      "name": "Data Structure & Algorithm",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    },
+    {
+      "id": "C026",
+      "code": "CSL 221",
+      "name": "Data Structure & Algorithm Lab",
+      "semester": 3,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": false,
+      "paired_theory_id": "C025"
+    },
+    {
+      "id": "C027",
+      "code": "ENG 134",
+      "name": "Communication Skills",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C028",
+      "code": "ISL 109",
+      "name": "Understanding Quran-II",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C029",
+      "code": "BES 103",
+      "name": "Critical Thinking",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C030",
+      "code": "CEN 323",
+      "name": "Computer Organization and Assembly Language",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "ARCH",
+      "elective": false
+    },
+    {
+      "id": "C031",
+      "code": "CEL 323",
+      "name": "Computer Organization & Assembly Language Lab",
+      "semester": 4,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "ARCH",
+      "elective": false,
+      "paired_theory_id": "C030"
+    },
+    {
+      "id": "C032",
+      "code": "ENG 123",
+      "name": "Expository Writing",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C033",
+      "code": "CSC 220",
+      "name": "Database Management Systems",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    },
+    {
+      "id": "C034",
+      "code": "CSL 220",
+      "name": "Database Management Systems Lab",
+      "semester": 4,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": false,
+      "paired_theory_id": "C033"
+    },
+    {
+      "id": "C035",
+      "code": "HSS 423",
+      "name": "Entrepreneurship",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C036",
+      "code": "SEN 220",
+      "name": "Software Engineering",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": false
+    },
+    {
+      "id": "C037",
+      "code": "ISL 110",
+      "name": "Understanding Quran-III",
+      "semester": 4,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C038",
+      "code": "CSC 320",
+      "name": "Operating Systems",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "OS",
+      "elective": false
+    },
+    {
+      "id": "C039",
+      "code": "CSL 320",
+      "name": "Operating Systems Lab",
+      "semester": 5,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "OS",
+      "elective": false,
+      "paired_theory_id": "C038"
+    },
+    {
+      "id": "C040",
+      "code": "CSC 315",
+      "name": "Theory of Automata",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": false
+    },
+    {
+      "id": "C041",
+      "code": "CSC 321",
+      "name": "Design and Analysis of Algorithms",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    },
+    {
+      "id": "C042",
+      "code": "CSC 327",
+      "name": "Computer Architecture",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "ARCH",
+      "elective": false
+    },
+    {
+      "id": "C043",
+      "code": "CSL 327",
+      "name": "Computer Architecture Lab",
+      "semester": 5,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "ARCH",
+      "elective": false,
+      "paired_theory_id": "C042"
+    },
+    {
+      "id": "C044",
+      "code": "CSC 412",
+      "name": "Artificial Intelligence",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": false
+    },
+    {
+      "id": "C045",
+      "code": "CSL 411",
+      "name": "Artificial Intelligence Lab",
+      "semester": 5,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": false,
+      "paired_theory_id": "C044"
+    },
+    {
+      "id": "C046",
+      "code": "ISL 111",
+      "name": "Understanding Quran-IV",
+      "semester": 5,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C047",
+      "code": "CSC 323",
+      "name": "Compiler Construction",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": false
+    },
+    {
+      "id": "C048",
+      "code": "CSL 323",
+      "name": "Compiler Construction Lab",
+      "semester": 6,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "CS",
+      "elective": false,
+      "paired_theory_id": "C047"
+    },
+    {
+      "id": "C049",
+      "code": "AIC 301",
+      "name": "Machine Learning",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C050",
+      "code": "AIL 301",
+      "name": "Machine Learning Lab",
+      "semester": 6,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": true,
+      "paired_theory_id": "C049"
+    },
+    {
+      "id": "C051",
+      "code": "CSC 444",
+      "name": "Computer Graphics",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C052",
+      "code": "CSL 444",
+      "name": "Computer Graphics Lab",
+      "semester": 6,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C051"
+    },
+    {
+      "id": "C053",
+      "code": "CSC 452",
+      "name": "Data Mining",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": true
+    },
+    {
+      "id": "C054",
+      "code": "SEN 321",
+      "name": "Human Computer Interaction",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": false
+    },
+    {
+      "id": "C055",
+      "code": "SEN 320",
+      "name": "Human Computer Interaction Lab",
+      "semester": 6,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": false,
+      "paired_theory_id": "C054"
+    },
+    {
+      "id": "C056",
+      "code": "ISL 112",
+      "name": "Understanding Quran-V",
+      "semester": 6,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C057",
+      "code": "FYP 400",
+      "name": "Final Year Project",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": false
+    },
+    {
+      "id": "C058",
+      "code": "CSC 470",
+      "name": "Advanced Databases",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    },
+    {
+      "id": "C059",
+      "code": "CSL 470",
+      "name": "Advanced Databases Lab",
+      "semester": 7,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": false,
+      "paired_theory_id": "C058"
+    },
+    {
+      "id": "C060",
+      "code": "MKT 110",
+      "name": "Principles of Marketing",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C061",
+      "code": "SEN 310",
+      "name": "Web Engineering",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C062",
+      "code": "SEL 310",
+      "name": "Web Engineering Lab",
+      "semester": 7,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C061"
+    },
+    {
+      "id": "C063",
+      "code": "CSC 341",
+      "name": "Mobile Application Development",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C064",
+      "code": "CSL 341",
+      "name": "Mobile Application Development Lab",
+      "semester": 7,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C063"
+    },
+    {
+      "id": "C065",
+      "code": "ISL 113",
+      "name": "Seerah-I",
+      "semester": 7,
+      "type": "theory",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C066",
+      "code": "CSC 407",
+      "name": "Information Security",
+      "semester": 8,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SEC",
+      "elective": false
+    },
+    {
+      "id": "C067",
+      "code": "AIC 302",
+      "name": "Parallel & Distributed Computing",
+      "semester": 8,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": false
+    },
+    {
+      "id": "C068",
+      "code": "AIL 302",
+      "name": "Parallel & Distributed Computing Lab",
+      "semester": 8,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "CS",
+      "elective": false,
+      "paired_theory_id": "C067"
+    },
+    {
+      "id": "C069",
+      "code": "CEN 444",
+      "name": "Digital Image Processing",
+      "semester": 8,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C070",
+      "code": "CEL 444",
+      "name": "Digital Image Processing Lab",
+      "semester": 8,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": true,
+      "paired_theory_id": "C069"
+    },
+    {
+      "id": "C071",
+      "code": "CSC 404",
+      "name": "Blockchain Technologies",
+      "semester": 8,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SEC",
+      "elective": true
+    },
+    {
+      "id": "C072",
+      "code": "ISL 114",
+      "name": "Seerah-II",
+      "semester": 8,
+      "type": "theory",
+      "credit_hours": 0,
+      "sessions_per_week": 1,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C073",
+      "code": "CSC 325",
+      "name": "Artificial Intelligence ( Computing Core )",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": false
+    },
+    {
+      "id": "C074",
+      "code": "CSL 325",
+      "name": "Artificial Intelligence Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": false,
+      "paired_theory_id": "C073"
+    },
+    {
+      "id": "C075",
+      "code": "CSC 468",
+      "name": "Advanced Databases ( CS Core )",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    },
+    {
+      "id": "C076",
+      "code": "CSL 468",
+      "name": "Advanced Databases Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": false,
+      "paired_theory_id": "C075"
+    },
+    {
+      "id": "C077",
+      "code": "CSC 521",
+      "name": "Advanced Design and Analysis of Algorithm",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": true
+    },
+    {
+      "id": "C078",
+      "code": "CEN 451",
+      "name": "Data Encryption and Security",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SEC",
+      "elective": true
+    },
+    {
+      "id": "C079",
+      "code": "CSC 454",
+      "name": "Data Warehousing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": true
+    },
+    {
+      "id": "C080",
+      "code": "CSC 490",
+      "name": "Introduction to Cloud Computing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C081",
+      "code": "SEN 455",
+      "name": "Knowledge Based Management System",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C082",
+      "code": "CSC 458",
+      "name": "Management Information System",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C083",
+      "code": "CSC 441",
+      "name": "Natural Language Processing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C084",
+      "code": "CSC 449",
+      "name": "Neural Networks & Fuzzy Logic",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C085",
+      "code": "SEN 422",
+      "name": "Semantic Computing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C086",
+      "code": "SEN 458",
+      "name": "Software Requirement Engineering",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C087",
+      "code": "CSC 451",
+      "name": "Theory of Programming Languages",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": true
+    },
+    {
+      "id": "C088",
+      "code": "SEN 456",
+      "name": "Usability Engineering",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C089",
+      "code": "CSC 489",
+      "name": "Ubiquitous Computing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "NET",
+      "elective": true
+    },
+    {
+      "id": "C090",
+      "code": "SEN 410",
+      "name": "Software Project Management",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C091",
+      "code": "SEN 420",
+      "name": "Software Quality Assurance",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C092",
+      "code": "SEN 447",
+      "name": "Software Testing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C093",
+      "code": "ITC 411",
+      "name": "Cyber Security",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SEC",
+      "elective": true
+    },
+    {
+      "id": "C094",
+      "code": "CSC 464",
+      "name": "Computer Vision",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C095",
+      "code": "CSC 448",
+      "name": "Introduction to Bioinformatics",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C096",
+      "code": "CEN 449",
+      "name": "Internet of Things",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "NET",
+      "elective": true
+    },
+    {
+      "id": "C097",
+      "code": "CSC 488",
+      "name": "Big Data Analytics",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": true
+    },
+    {
+      "id": "C098",
+      "code": "CSL 488",
+      "name": "Big Data Analytics Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": true,
+      "paired_theory_id": "C097"
+    },
+    {
+      "id": "C099",
+      "code": "CSC 484",
+      "name": "Content Management",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C100",
+      "code": "CSL 484",
+      "name": "Content Management Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C099"
+    },
+    {
+      "id": "C101",
+      "code": "CSC 319",
+      "name": "Game Development and Design",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C102",
+      "code": "CSL 319",
+      "name": "Game Development and Design Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C101"
+    },
+    {
+      "id": "C103",
+      "code": "CSC 466",
+      "name": "Introduction to Biometrics",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C104",
+      "code": "CSL 466",
+      "name": "Introduction to Biometrics Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": true,
+      "paired_theory_id": "C103"
+    },
+    {
+      "id": "C105",
+      "code": "CSC 487",
+      "name": "Introduction to Data Science",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": true
+    },
+    {
+      "id": "C106",
+      "code": "CSL 487",
+      "name": "Introduction to Data Science Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "DS",
+      "elective": true,
+      "paired_theory_id": "C105"
+    },
+    {
+      "id": "C107",
+      "code": "SEN 493",
+      "name": "Multimedia Systems",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C108",
+      "code": "SEL 493",
+      "name": "Multimedia Systems Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C107"
+    },
+    {
+      "id": "C109",
+      "code": "CEN 458",
+      "name": "Robotics",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": true
+    },
+    {
+      "id": "C110",
+      "code": "CEL 458",
+      "name": "Robotics Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "CS",
+      "elective": true,
+      "paired_theory_id": "C109"
+    },
+    {
+      "id": "C111",
+      "code": "SEN 448",
+      "name": "Software Application for Mobile Device",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C112",
+      "code": "SEL 448",
+      "name": "Software Application for Mobile Device Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C111"
+    },
+    {
+      "id": "C113",
+      "code": "SEN 457",
+      "name": "Software Design and Architecture",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C114",
+      "code": "SEL 457",
+      "name": "Software Design and Architecture Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C113"
+    },
+    {
+      "id": "C115",
+      "code": "CSC 313",
+      "name": "Visual Programming",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "SE",
+      "elective": true
+    },
+    {
+      "id": "C116",
+      "code": "CSL 313",
+      "name": "Visual Programming Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "SE",
+      "elective": true,
+      "paired_theory_id": "C115"
+    },
+    {
+      "id": "C117",
+      "code": "AIC 401",
+      "name": "Deep Learning",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "AI",
+      "elective": true
+    },
+    {
+      "id": "C118",
+      "code": "AIL 401",
+      "name": "Deep Learning Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "AI",
+      "elective": true,
+      "paired_theory_id": "C117"
+    },
+    {
+      "id": "C119",
+      "code": "CSC 400",
+      "name": "Quantum Computing",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "CS",
+      "elective": true
+    },
+    {
+      "id": "C120",
+      "code": "CSL 400",
+      "name": "Quantum Computing Lab",
+      "semester": null,
+      "type": "lab",
+      "credit_hours": 1,
+      "sessions_per_week": 1,
+      "session_length": 3,
+      "area": "CS",
+      "elective": true,
+      "paired_theory_id": "C119"
+    },
+    {
+      "id": "C121",
+      "code": "ENG 320",
+      "name": "Technical Writing and Presentation Skills",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C122",
+      "code": "PAK 101",
+      "name": "Pakistan Studies",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C123",
+      "code": "HSS 217",
+      "name": "Introduction to Sociology",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 2,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": false
+    },
+    {
+      "id": "C124",
+      "code": "HSS 107",
+      "name": "Introduction to Psychology",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C125",
+      "code": "HSS 115",
+      "name": "Introduction to Media Studies",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C126",
+      "code": "FIN 201",
+      "name": "Fundamentals of Finance",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C127",
+      "code": "MGT 111",
+      "name": "Principles of Management",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C128",
+      "code": "MGT 242",
+      "name": "Organizational Theory and Behavior",
+      "semester": null,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "HUM",
+      "elective": true
+    },
+    {
+      "id": "C129",
+      "code": "CSC 221",
+      "name": "data structure & algorithm",
+      "semester": 3,
+      "type": "theory",
+      "credit_hours": 3,
+      "sessions_per_week": 2,
+      "session_length": 1,
+      "area": "DS",
+      "elective": false
+    }
+  ],
+  "offerings": [
+    {
+      "id": "O001",
+      "course_id": "C001",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T02",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O002",
+      "course_id": "C003",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T15",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O003",
+      "course_id": "C005",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O004",
+      "course_id": "C007",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T11",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O005",
+      "course_id": "C008",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T14",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O006",
+      "course_id": "C009",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T07",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O007",
+      "course_id": "C010",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T10",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O008",
+      "course_id": "C002",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T02",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O009",
+      "course_id": "C004",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T15",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O010",
+      "course_id": "C006",
+      "section_id": "SEC-1A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O011",
+      "course_id": "C001",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T03",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O012",
+      "course_id": "C003",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T15",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O013",
+      "course_id": "C005",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T17",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O014",
+      "course_id": "C007",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T21",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O015",
+      "course_id": "C008",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T12",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O016",
+      "course_id": "C009",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T23",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O017",
+      "course_id": "C010",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T25",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O018",
+      "course_id": "C002",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T03",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O019",
+      "course_id": "C004",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T15",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O020",
+      "course_id": "C006",
+      "section_id": "SEC-1B",
+      "elective_group_id": null,
+      "teacher_id": "T17",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O021",
+      "course_id": "C011",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T11",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O022",
+      "course_id": "C012",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T26",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O023",
+      "course_id": "C014",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T29",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O024",
+      "course_id": "C016",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T21",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O025",
+      "course_id": "C017",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T32",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O026",
+      "course_id": "C018",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T27",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O027",
+      "course_id": "C019",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T34",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O028",
+      "course_id": "C013",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T26",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O029",
+      "course_id": "C015",
+      "section_id": "SEC-2A",
+      "elective_group_id": null,
+      "teacher_id": "T29",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O030",
+      "course_id": "C011",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T11",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O031",
+      "course_id": "C012",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T28",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O032",
+      "course_id": "C014",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T24",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O033",
+      "course_id": "C016",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T21",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O034",
+      "course_id": "C017",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T35",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O035",
+      "course_id": "C018",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T10",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O036",
+      "course_id": "C019",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T25",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O037",
+      "course_id": "C013",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T28",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O038",
+      "course_id": "C015",
+      "section_id": "SEC-2B",
+      "elective_group_id": null,
+      "teacher_id": "T24",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O039",
+      "course_id": "C020",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T34",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O040",
+      "course_id": "C021",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T03",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O041",
+      "course_id": "C022",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T11",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O042",
+      "course_id": "C023",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T13",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O043",
+      "course_id": "C025",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T38",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O044",
+      "course_id": "C027",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T35",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O045",
+      "course_id": "C028",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T27",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O046",
+      "course_id": "C024",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T13",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O047",
+      "course_id": "C026",
+      "section_id": "SEC-3A",
+      "elective_group_id": null,
+      "teacher_id": "T38",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O048",
+      "course_id": "C020",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T07",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O049",
+      "course_id": "C021",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T02",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O050",
+      "course_id": "C022",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T03",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O051",
+      "course_id": "C023",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T13",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O052",
+      "course_id": "C025",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T06",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O053",
+      "course_id": "C027",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T25",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O054",
+      "course_id": "C028",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T12",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O055",
+      "course_id": "C024",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T13",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O056",
+      "course_id": "C026",
+      "section_id": "SEC-3B",
+      "elective_group_id": null,
+      "teacher_id": "T06",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O057",
+      "course_id": "C029",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T14",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O058",
+      "course_id": "C030",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T39",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O059",
+      "course_id": "C032",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T23",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O060",
+      "course_id": "C033",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T20",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O061",
+      "course_id": "C035",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T27",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O062",
+      "course_id": "C036",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T18",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O063",
+      "course_id": "C037",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T32",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O064",
+      "course_id": "C031",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T39",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O065",
+      "course_id": "C034",
+      "section_id": "SEC-4A",
+      "elective_group_id": null,
+      "teacher_id": "T20",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O066",
+      "course_id": "C029",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T12",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O067",
+      "course_id": "C030",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T40",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O068",
+      "course_id": "C032",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T10",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O069",
+      "course_id": "C033",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T30",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O070",
+      "course_id": "C035",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T35",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O071",
+      "course_id": "C036",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T33",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O072",
+      "course_id": "C037",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T07",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O073",
+      "course_id": "C031",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T40",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O074",
+      "course_id": "C034",
+      "section_id": "SEC-4B",
+      "elective_group_id": null,
+      "teacher_id": "T30",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O075",
+      "course_id": "C038",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T33",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O076",
+      "course_id": "C040",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T16",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O077",
+      "course_id": "C041",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T36",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O078",
+      "course_id": "C042",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T29",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O079",
+      "course_id": "C044",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T04",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O080",
+      "course_id": "C046",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T25",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O081",
+      "course_id": "C039",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T33",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O082",
+      "course_id": "C043",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T29",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O083",
+      "course_id": "C045",
+      "section_id": "SEC-5A",
+      "elective_group_id": null,
+      "teacher_id": "T04",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O084",
+      "course_id": "C038",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T17",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O085",
+      "course_id": "C040",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T05",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O086",
+      "course_id": "C041",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T37",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O087",
+      "course_id": "C042",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T40",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O088",
+      "course_id": "C044",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T08",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O089",
+      "course_id": "C046",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T32",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O090",
+      "course_id": "C039",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T17",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O091",
+      "course_id": "C043",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T40",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O092",
+      "course_id": "C045",
+      "section_id": "SEC-5B",
+      "elective_group_id": null,
+      "teacher_id": "T08",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O093",
+      "course_id": "C047",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T31",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O094",
+      "course_id": "C051",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T43",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O095",
+      "course_id": "C053",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T41",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O096",
+      "course_id": "C054",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T36",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O097",
+      "course_id": "C056",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T27",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O098",
+      "course_id": "C048",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T31",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O099",
+      "course_id": "C050",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T22",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O100",
+      "course_id": "C052",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T43",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O101",
+      "course_id": "C055",
+      "section_id": "SEC-6A",
+      "elective_group_id": null,
+      "teacher_id": "T36",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O102",
+      "course_id": "C047",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T19",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O103",
+      "course_id": "C051",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T37",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O104",
+      "course_id": "C053",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T42",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O105",
+      "course_id": "C054",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T26",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O106",
+      "course_id": "C056",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T14",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O107",
+      "course_id": "C048",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T19",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O108",
+      "course_id": "C050",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T41",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O109",
+      "course_id": "C052",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T37",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O110",
+      "course_id": "C055",
+      "section_id": "SEC-6B",
+      "elective_group_id": null,
+      "teacher_id": "T26",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O111",
+      "course_id": "C057",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T44",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O112",
+      "course_id": "C058",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T42",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O113",
+      "course_id": "C060",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T34",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O114",
+      "course_id": "C061",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T43",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O115",
+      "course_id": "C063",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O116",
+      "course_id": "C065",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T35",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O117",
+      "course_id": "C059",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T42",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O118",
+      "course_id": "C062",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T43",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O119",
+      "course_id": "C064",
+      "section_id": "SEC-7A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O120",
+      "course_id": "C057",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T16",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O121",
+      "course_id": "C058",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T41",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O122",
+      "course_id": "C060",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T07",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O123",
+      "course_id": "C061",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T33",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O124",
+      "course_id": "C063",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T36",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O125",
+      "course_id": "C065",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T10",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O126",
+      "course_id": "C059",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T41",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O127",
+      "course_id": "C062",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T33",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O128",
+      "course_id": "C064",
+      "section_id": "SEC-7B",
+      "elective_group_id": null,
+      "teacher_id": "T36",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O129",
+      "course_id": "C066",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O130",
+      "course_id": "C067",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T05",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O131",
+      "course_id": "C069",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T22",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O132",
+      "course_id": "C071",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O133",
+      "course_id": "C072",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T12",
+      "enrolled": 50,
+      "kind": "theory"
+    },
+    {
+      "id": "O134",
+      "course_id": "C068",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T05",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O135",
+      "course_id": "C070",
+      "section_id": "SEC-8A",
+      "elective_group_id": null,
+      "teacher_id": "T22",
+      "enrolled": 50,
+      "kind": "lab"
+    },
+    {
+      "id": "O136",
+      "course_id": "C066",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O137",
+      "course_id": "C067",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T44",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O138",
+      "course_id": "C069",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T20",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O139",
+      "course_id": "C071",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T09",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O140",
+      "course_id": "C072",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T25",
+      "enrolled": 25,
+      "kind": "theory"
+    },
+    {
+      "id": "O141",
+      "course_id": "C068",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T44",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O142",
+      "course_id": "C070",
+      "section_id": "SEC-8B",
+      "elective_group_id": null,
+      "teacher_id": "T20",
+      "enrolled": 25,
+      "kind": "lab"
+    },
+    {
+      "id": "O143",
+      "course_id": "C083",
+      "section_id": null,
+      "elective_group_id": "EG-1",
+      "teacher_id": "T04",
+      "enrolled": 45,
+      "kind": "elective"
+    },
+    {
+      "id": "O144",
+      "course_id": "C049",
+      "section_id": null,
+      "elective_group_id": "EG-2",
+      "teacher_id": "T08",
+      "enrolled": 40,
+      "kind": "elective"
+    }
+  ],
+  "elective_groups": [
+    {
+      "id": "EG-1",
+      "course_id": "C083",
+      "member_sections": [
+        "SEC-5A",
+        "SEC-5B"
+      ],
+      "enrolled": 45
+    },
+    {
+      "id": "EG-2",
+      "course_id": "C049",
+      "member_sections": [
+        "SEC-6A",
+        "SEC-6B"
+      ],
+      "enrolled": 40
+    }
+  ],
+  "settings": {
+    "max_daily_section_hours": 6
+  },
+  "lab_policy": {
+    "course_requirements": {
+      "CSC 412": [
+        "gpu"
+      ],
+      "CSL 411": [
+        "gpu"
+      ],
+      "AIC 301": [
+        "gpu"
+      ],
+      "AIL 301": [
+        "gpu"
+      ],
+      "CSC 464": [
+        "gpu"
+      ],
+      "AIC 401": [
+        "gpu"
+      ],
+      "AIL 401": [
+        "gpu"
+      ],
+      "CEL 444": [
+        "gpu"
+      ],
+      "CSC 320": [
+        "linux"
+      ],
+      "CSL 320": [
+        "linux"
+      ],
+      "CEN 223": [
+        "network"
+      ],
+      "CEL 223": [
+        "network"
+      ],
+      "GSC 114": [
+        "physics"
+      ],
+      "GSL 113": [
+        "physics"
+      ]
+    },
+    "default_requirements": []
+  },
+  "events": [
+    {
+      "id": "EV-1",
+      "name": "CSP Hour",
+      "audience": "students",
+      "sections": [
+        "ALL"
+      ],
+      "slots": [
+        "WED-P5"
+      ],
+      "room_id": null
+    },
+    {
+      "id": "EV-2",
+      "name": "Departmental Seminar",
+      "audience": "teachers",
+      "sections": [],
+      "slots": [
+        "THU-P6"
+      ],
+      "room_id": null
+    }
+  ]
+}
